@@ -1,0 +1,1 @@
+實時波形繪製 (Live Waveforms)TIA 前級：示波器畫面上可觀察水霧雜訊加載在毫米波反射訊號上的變化，開啓濾波後可看到高頻水花雜訊被干擾抵消。Jerk 急停觸發：當加加速度突變（$> 1.5\text{G}$）時，強拉鎖存電路（StrongARM Latch）會在時脈（CLK）升沿後的 納秒級（ns） 延遲內迅速拉高電位。聲波驅動：展現 Class-AB 在極低偏置電流時的交越失真（Crossover Distortion）與調整過後的低 THD 正弦波輸出。動態 SPICE 指標（Metrics Console）當你調高溫度（Temperature）或改變電源電壓（VDD）時，系統會動態計算並更新亞閾值漏電流、整體功耗（$\mu\text{W}$） 與 相位裕度（Phase Margin）。
