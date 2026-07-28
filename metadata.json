@@ -1,0 +1,6 @@
+{
+  "name": "FPGA 智能浴廁邊緣計算系統",
+  "description": "整合 FPGA 邊緣硬體加速與 DSL 全語法算子鏈的智能浴廁控管、隱私保護、防霉排風與跌倒即時救援系統",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
